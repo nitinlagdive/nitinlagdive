@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Nitin Lagdive 👋
 
-<!--
-**nitinlagdive/nitinlagdive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Telecommunication Engineering Student
 
-Here are some ideas to get you started:
+💻 Interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Verilog HDL
+* Digital Design
+* VLSI Design
+* FPGA Development
+* Embedded Systems
+
+🛠️ Tools:
+
+* Icarus Verilog
+* GTKWave
+* VS Code
+* Git & GitHub
+* Vivado
+* Arduino IDE
+
+🚀 Projects:
+
+* UART Communication System using Verilog HDL
+* Angle Measurement Device
+* Temperature Controlled Fan
+* Smart Helmet for Mine Workers
+
+📫 Connect with me on LinkedIn
